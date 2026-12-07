@@ -2,6 +2,8 @@
 Official implement of GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting (AAAI 2027)
 
 Shaocheng Shen, Zihan Zheng, Kejin Li, Lu Liu, Xiaoyun Zhang, Qiang Hu, Wenjun Zhang
+<img width="1705" height="714" alt="image" src="https://github.com/user-attachments/assets/14bb9de7-3c14-4fd3-8cbe-84a8fada7375" />
+
 
 ## Some Information
 
